@@ -45,7 +45,7 @@ released; rhizomorph is in the design stage with no engine code yet.
 
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'fontFamily': 'ui-sans-serif, Segoe UI, Helvetica, Arial, sans-serif', 'fontSize': '15px', 'primaryColor': '#111a35', 'primaryTextColor': '#e2e8f0', 'primaryBorderColor': '#3b82f6', 'lineColor': '#3b82f6', 'edgeLabelBackground': '#111a35', 'tertiaryColor': '#0b1020'}}}%%
-flowchart LR
+flowchart TD
   classDef input fill:#0b1020,stroke:#06b6d4,stroke-width:2px,color:#e2e8f0
   classDef step fill:#111a35,stroke:#3b82f6,stroke-width:2px,color:#e2e8f0
   classDef decide fill:#111a35,stroke:#8b5cf6,stroke-width:2px,color:#e2e8f0
