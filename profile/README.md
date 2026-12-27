@@ -3,20 +3,17 @@
 
 <h1>lusoris</h1>
 
-[![Discord](https://img.shields.io/badge/community-Discord-3b82f6?style=for-the-badge&labelColor=111a35)](https://discord.gg/xrNmh56vb7)
-[![GitHub Sponsors](https://img.shields.io/badge/support-Sponsors-8b5cf6?style=for-the-badge&labelColor=111a35)](https://github.com/sponsors/lusoris)
-[![Ko-fi](https://img.shields.io/badge/support-Ko--fi-06b6d4?style=for-the-badge&labelColor=111a35)](https://ko-fi.com/lusoris)
+Personal projects for media search, home automation and Farming Simulator 25.
 
-**Personal projects and shared community files.**
+[![SnatchArr release](https://img.shields.io/github/v/release/lusoris/SnatchArr?style=for-the-badge&labelColor=111a35&label=SnatchArr)](https://github.com/lusoris/SnatchArr/releases)
+[![SnatchArr checks](https://img.shields.io/github/actions/workflow/status/lusoris/SnatchArr/ci.yml?style=for-the-badge&labelColor=111a35&label=checks)](https://github.com/lusoris/SnatchArr/actions/workflows/ci.yml)
+[![SnatchArr licence](https://img.shields.io/badge/licence-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](https://github.com/lusoris/SnatchArr/blob/HEAD/LICENSE)
 
 [SnatchArr](https://lusoris.github.io/SnatchArr/) · [rhizomorph](https://lusoris.github.io/rhizomorph/) · [fae](https://github.com/lusoris/fae) · [Plurano](https://github.com/plurano) · [Discord](https://discord.gg/xrNmh56vb7) · [Sponsors](https://github.com/sponsors/lusoris) · [Ko-fi](https://ko-fi.com/lusoris)
 
 </div>
 
-Personal projects of lusoris: media search, home automation and a framework for
-Farming Simulator 25. Its repositories also share the community files kept here.
-
-Status: SnatchArr is released for use today. fae is in development and not
+**Status:** SnatchArr is released for use today. fae is in development and not
 released; rhizomorph is in the design stage with no engine code yet.
 
 ## Start here
@@ -75,3 +72,7 @@ Support this work on [GitHub Sponsors](https://github.com/sponsors/lusoris) or
 ## Licence
 
 Each repository declares its own licence.
+
+[![Discord](https://img.shields.io/badge/community-Discord-3b82f6?style=for-the-badge&labelColor=111a35)](https://discord.gg/xrNmh56vb7)
+[![GitHub Sponsors](https://img.shields.io/badge/support-Sponsors-8b5cf6?style=for-the-badge&labelColor=111a35)](https://github.com/sponsors/lusoris)
+[![Ko-fi](https://img.shields.io/badge/support-Ko--fi-06b6d4?style=for-the-badge&labelColor=111a35)](https://ko-fi.com/lusoris)
