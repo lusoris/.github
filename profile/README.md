@@ -14,8 +14,8 @@ Personal projects for people who run their own media server or smart home, and f
 </div>
 
 **Status:** SnatchArr is pre-alpha and has published releases. fae is in
-development and not released; rhizomorph is in the design stage with no engine
-code yet.
+development and not released. rhizomorph is in early development: its kernel
+library exists, but there is no engine to run and no release.
 
 ## Start here
 
@@ -33,7 +33,7 @@ code yet.
 | :--- | :--- | :--- |
 | [SnatchArr](https://lusoris.github.io/SnatchArr/) | Asks Sonarr, Radarr, Lidarr, Whisparr, and Readarr for missing items and upgrades in small batches under an hourly cap (Go). | pre-alpha, released |
 | [fae](https://github.com/lusoris/fae) | Offline-first operations framework; first target Farming Simulator 25. | in development |
-| [rhizomorph](https://lusoris.github.io/rhizomorph/) | Local-first smart-home and building-automation engine (Rust core, SvelteKit interface; no engine code yet). | design stage |
+| [rhizomorph](https://lusoris.github.io/rhizomorph/) | Local-first smart-home and building-automation engine (Rust core, SvelteKit interface planned). | early development |
 
 ### Organisations
 
@@ -41,7 +41,7 @@ code yet.
 | :--- | :--- |
 | [Plurano](https://github.com/plurano) | Shared libraries, including `golusoris`. |
 | [JellySin](https://github.com/jellysin) | Plugins for Jellyfin 12. The Last.fm plugin is released; Trakt is in development and SnatchArr is planned. |
-| [Tekmora](https://github.com/tekmora) | Tools for work with AI agents. |
+| [Tekmora](https://github.com/tekmora) | Tools for work with AI agents, system images and research. |
 | [Vidiko](https://github.com/vidiko) | Video quality. |
 
 ```mermaid
