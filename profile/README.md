@@ -3,7 +3,7 @@
 
 <h1>lusoris</h1>
 
-Personal projects for media search, home automation and Farming Simulator 25.
+Personal projects for people who run their own media server or smart home, and for Farming Simulator 25 players.
 
 [![SnatchArr release](https://img.shields.io/github/v/release/lusoris/SnatchArr?style=for-the-badge&labelColor=111a35&label=SnatchArr)](https://github.com/lusoris/SnatchArr/releases)
 [![SnatchArr checks](https://img.shields.io/github/actions/workflow/status/lusoris/SnatchArr/ci.yml?style=for-the-badge&labelColor=111a35&label=checks)](https://github.com/lusoris/SnatchArr/actions/workflows/ci.yml)
@@ -39,7 +39,7 @@ released; rhizomorph is in the design stage with no engine code yet.
 | Organisation | What it does |
 | :--- | :--- |
 | [Plurano](https://github.com/plurano) | Shared libraries, including `golusoris`. |
-| [JellySin](https://github.com/jellysin) | Jellyfin 12 plugins, including `plugin-snatcharr`. |
+| [JellySin](https://github.com/jellysin) | Plugins for Jellyfin 12. The Last.fm plugin is released; Trakt is in development and SnatchArr is planned. |
 | [Tekmora](https://github.com/tekmora) | Tools for work with AI agents. |
 | [Vidiko](https://github.com/vidiko) | Video quality. |
 
@@ -52,17 +52,16 @@ flowchart TD
 
   plurano["Plurano<br/>shared libraries"]:::input
   snatcharr["SnatchArr<br/>released"]:::step
-  plugin["JellySin<br/>plugin-snatcharr"]:::decide
+  plugin["JellySin plugin<br/>planned, no code yet"]:::decide
 
   plurano -->|used by| snatcharr
-  plugin -->|belongs to| snatcharr
+  plugin -.->|will connect to| snatcharr
 ```
 
 ## Contribute
 
-Default community files shared across `lusoris` repositories live in
-[lusoris/.github](https://github.com/lusoris/.github). Join
-[Discord](https://discord.gg/xrNmh56vb7) for questions and discussion.
+Each project page links its own contributing guide. For questions and
+discussion, join [Discord](https://discord.gg/xrNmh56vb7).
 
 ## Support
 
