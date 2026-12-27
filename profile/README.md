@@ -13,8 +13,9 @@ Personal projects for people who run their own media server or smart home, and f
 
 </div>
 
-**Status:** SnatchArr is released for use today. fae is in development and not
-released; rhizomorph is in the design stage with no engine code yet.
+**Status:** SnatchArr is pre-alpha and has published releases. fae is in
+development and not released; rhizomorph is in the design stage with no engine
+code yet.
 
 ## Start here
 
@@ -30,7 +31,7 @@ released; rhizomorph is in the design stage with no engine code yet.
 
 | Project | What it does | State |
 | :--- | :--- | :--- |
-| [SnatchArr](https://lusoris.github.io/SnatchArr/) | Asks Sonarr, Radarr, Lidarr, Whisparr, and Readarr for missing items and upgrades in small batches under an hourly cap (Go). | released |
+| [SnatchArr](https://lusoris.github.io/SnatchArr/) | Asks Sonarr, Radarr, Lidarr, Whisparr, and Readarr for missing items and upgrades in small batches under an hourly cap (Go). | pre-alpha, released |
 | [fae](https://github.com/lusoris/fae) | Offline-first operations framework; first target Farming Simulator 25. | in development |
 | [rhizomorph](https://lusoris.github.io/rhizomorph/) | Local-first smart-home and building-automation engine (Rust core, SvelteKit interface; no engine code yet). | design stage |
 
@@ -51,7 +52,7 @@ flowchart TD
   classDef decide fill:#111a35,stroke:#8b5cf6,stroke-width:2px,color:#e2e8f0
 
   plurano["Plurano<br/>shared libraries"]:::input
-  snatcharr["SnatchArr<br/>released"]:::step
+  snatcharr["SnatchArr<br/>pre-alpha, released"]:::step
   plugin["JellySin plugin<br/>planned, no code yet"]:::decide
 
   plurano -->|used by| snatcharr
@@ -60,8 +61,11 @@ flowchart TD
 
 ## Contribute
 
-Each project page links its own contributing guide. For questions and
-discussion, join [Discord](https://discord.gg/xrNmh56vb7).
+Read the contributing guide of the project first:
+[SnatchArr](https://github.com/lusoris/SnatchArr/blob/HEAD/CONTRIBUTING.md),
+[fae](https://github.com/lusoris/fae/blob/HEAD/CONTRIBUTING.md) or
+[rhizomorph](https://github.com/lusoris/rhizomorph/blob/HEAD/CONTRIBUTING.md).
+For questions and discussion, join [Discord](https://discord.gg/xrNmh56vb7).
 
 ## Support
 
@@ -70,7 +74,7 @@ Support this work on [GitHub Sponsors](https://github.com/sponsors/lusoris) or
 
 ## Licence
 
-Each repository declares its own licence.
+Each project repository declares its own licence.
 
 [![Discord](https://img.shields.io/badge/community-Discord-3b82f6?style=for-the-badge&labelColor=111a35)](https://discord.gg/xrNmh56vb7)
 [![GitHub Sponsors](https://img.shields.io/badge/support-Sponsors-8b5cf6?style=for-the-badge&labelColor=111a35)](https://github.com/sponsors/lusoris)
