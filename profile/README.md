@@ -3,25 +3,22 @@
 
 <h1>lusoris</h1>
 
-Personal projects for people who run their own media server or smart home, and for Farming Simulator 25 players.
+Tools for media servers and smart homes, a Farming Simulator 25 mod and a fantasy game in development.
 
 [![SnatchArr release](https://img.shields.io/github/v/release/lusoris/SnatchArr?style=for-the-badge&labelColor=111a35&label=SnatchArr)](https://github.com/lusoris/SnatchArr/releases)
 [![SnatchArr checks](https://img.shields.io/github/actions/workflow/status/lusoris/SnatchArr/ci.yml?style=for-the-badge&labelColor=111a35&label=checks)](https://github.com/lusoris/SnatchArr/actions/workflows/ci.yml)
 [![SnatchArr licence](https://img.shields.io/badge/licence-EUPL--1.2-3b82f6?style=for-the-badge&labelColor=111a35)](https://github.com/lusoris/SnatchArr/blob/HEAD/LICENSE)
 
-[SnatchArr](https://lusoris.github.io/SnatchArr/) · [rhizomorph](https://lusoris.github.io/rhizomorph/) · [fae](https://github.com/lusoris/fae) · [Plurano](https://github.com/plurano) · [Discord](https://discord.gg/xrNmh56vb7) · [Sponsors](https://github.com/sponsors/lusoris) · [Ko-fi](https://ko-fi.com/lusoris)
+[SnatchArr](https://lusoris.github.io/SnatchArr/) · [rhizomorph](https://lusoris.github.io/rhizomorph/) · [FAE](https://lusoris.github.io/fae/) · [Plurano](https://github.com/plurano) · [Discord](https://discord.gg/xrNmh56vb7) · [Sponsors](https://github.com/sponsors/lusoris) · [Ko-fi](https://ko-fi.com/lusoris)
 
 </div>
-
-**Status:** SnatchArr is pre-alpha and has published releases. fae is in
-development and not released. rhizomorph is in early development: its kernel
-library exists, but there is no engine to run and no release.
 
 ## Start here
 
 - Batch missing-item and upgrade searches under an hourly cap across Sonarr,
   Radarr, Lidarr, Whisparr, and Readarr:
   [SnatchArr docs](https://lusoris.github.io/SnatchArr/).
+- Track transport jobs in a single-player Farming Simulator 25 career on PC with [FAE](https://lusoris.github.io/fae/). Download [the mod ZIP](https://github.com/lusoris/fae/releases/latest/download/FS25_FAE.zip).
 - Find `golusoris`, which moved to Plurano, and the other shared libraries:
   [Plurano](https://github.com/plurano).
 - Ask questions or follow work across repositories:
@@ -29,11 +26,20 @@ library exists, but there is no engine to run and no release.
 
 ## Projects
 
-| Project | What it does | State |
-| :--- | :--- | :--- |
-| [SnatchArr](https://lusoris.github.io/SnatchArr/) | Asks Sonarr, Radarr, Lidarr, Whisparr, and Readarr for missing items and upgrades in small batches under an hourly cap (Go). | pre-alpha, released |
-| [fae](https://github.com/lusoris/fae) | Offline-first operations framework; first target Farming Simulator 25. | in development |
-| [rhizomorph](https://lusoris.github.io/rhizomorph/) | Local-first smart-home and building-automation engine (Rust core, SvelteKit interface planned). | early development |
+- [**SnatchArr**](https://lusoris.github.io/SnatchArr/) · *pre-alpha, released*<br>
+  Asks Sonarr, Radarr, Lidarr, Whisparr, and Readarr for missing items and upgrades in small batches under an hourly cap (Go).
+
+- [**FAE**](https://lusoris.github.io/fae/) · *released*<br>
+  A manual transport job board for Farming Simulator 25 on PC. Jobs stay with your save.
+
+- [**Guilded Frontier**](https://lusoris.github.io/guilded-frontier/) · *in development*<br>
+  A 3D fantasy MMORPG about a gold rush. Explore the Sunreach or try the local Rust prototype.
+
+- [**rhizomorph**](https://lusoris.github.io/rhizomorph/) · *early development*<br>
+  Rust library for local smart-home and building automation. The standalone engine and interface are planned.
+
+- [**emBodied**](https://lusoris.github.io/embodied/) · *concept*<br>
+  Design documents for an adults-only platform about body representation and consent.
 
 ### Organisations
 
